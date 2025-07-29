@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- SEO Essentials -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fully semantic HTML5 webpage demonstrating proper structure for accessibility and SEO">
+    <meta name="keywords" content="HTML5, semantic web, accessibility, SEO">
+    <title>Semantic Web Page | Accessible & SEO Optimized</title>
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+    <!-- Skip Navigation for Screen Readers -->
+    <nav aria-label="Skip links">
+        <ul>
+            <li><a href="#main-content">Skip to main content</a></li>
+            <li><a href="#site-navigation">Skip to navigation</a></li>
+        </ul>
+    </nav>
+
+    <!-- Site Header -->
+    <header role="banner">
+        <hgroup>
+            <h1>Semantic Web Design</h1>
+            <p>Building accessible, search-friendly websites</p>
+        </hgroup>
+        
+        <figure>
+            <img src="C:\Users\HP\Documents\SEE\Week1\Company.jpeg" alt="Company logo" width="150" height="50">
+        </figure>
+    </header>
+
+    <!-- Primary Navigation -->
+    <nav id="site-navigation" aria-label="Main navigation">
+        <ul>
+            <li><a href="/" aria-current="page">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/services">Services</a></li>
+            <li><a href="/articles">Articles</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        <!-- Featured Article -->
+        <article>
+            <header>
+                <h2>The Power of Semantic HTML</h2>
+                <p>Published <time datetime="2025-07-29">July 29, 2025</time> by <address rel="author">Joshua Chirchir</address></p>
+            </header>
+            
+            <section aria-labelledby="section1">
+                <h3 id="section1">Accessibility Benefits</h3>
+                <p>Semantic HTML provides meaningful structure that assistive technologies can interpret accurately.</p>
+                
+                <figure>
+                    <img src="accessibility.jpg" alt="Screen reader user navigating a website" width="800" height="450" loading="lazy">
+                    <figcaption>Proper semantics enable better screen reader experiences</figcaption>
+                </figure>
+            </section>
+            
+            <section aria-labelledby="section2">
+                <h3 id="section2">SEO Advantages</h3>
+                <p>Search engines prioritize content with clear semantic structure and relationships.</p>
+                <ol>
+                    <li>Improved content understanding</li>
+                    <li>Better ranking for relevant queries</li>
+                    <li>Enhanced featured snippets</li>
+                </ol>
+            </section>
+        </article>
+        
+        <!-- Secondary Content -->
+        <aside aria-label="Related content">
+            <section>
+                <h2>Learn More</h2>
+                <nav aria-label="Related articles">
+                    <ul>
+                        <li><a href="/accessibility-guide">Accessibility Guide</a></li>
+                        <li><a href="/semantic-elements">HTML5 Semantic Elements</a></li>
+                        <li><a href="/seo-best-practices">SEO Best Practices</a></li>
+                    </ul>
+                </nav>
+            </section>
+        </aside>
+    </main>
+
+    <!-- Page Footer -->
+    <footer role="contentinfo">
+        <section aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Information</h2>
+            <address>
+                <p>Email: <a href="mailto:joshkem32@gmail.com">joshkem32@gmail.com</a></p>
+                <p>Phone: <a href="tel:+254711205486">+254711205486</a></p>
+                <p>Location: Eldoret Street, Eldoret City</p>
+            </address>
+        </section>
+        
+        <section aria-labelledby="legal-heading">
+            <h2 id="legal-heading">Legal Information</h2>
+            <nav aria-label="Legal links">
+                <ul>
+                    <li><a href="/privacy">Privacy Policy</a></li>
+                    <li><a href="/terms">Terms of Service</a></li>
+                    <li><a href="/cookies">Cookie Policy</a></li>
+                </ul>
+            </nav>
+        </section>
+        
+        <p><small>&copy; <time datetime="2023">2023</time> Semantic Web Design. All rights reserved.</small></p>
+    </footer>
+</body>
+</html>
