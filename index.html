@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assignment</title>
+  <meta name="description" content="An example HTML5 page with semantic structure, accessibility enhancements, and SEO-friendly metadata." />
+  <meta name="keywords" content="HTML5, semantic HTML, accessibility, SEO, web development" />
+  <meta name="author" content="Your Name" />
+</head>
+<body>
+  <header role="banner">
+    <h1>Welcome to Our Example Website</h1>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#main-content">Skip to main content</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Us</h2>
+      <p>We are dedicated to providing high-quality web development services.</p>
+    </section>
+
+    <section id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Services</h2>
+      <article aria-labelledby="service1-heading">
+        <h3 id="service1-heading">Web Design</h3>
+        <p>Creating responsive and accessible website designs.</p>
+      </article>
+      <article aria-labelledby="service2-heading">
+        <h3 id="service2-heading">SEO Optimization</h3>
+        <p>Improving your search engine rankings and visibility.</p>
+      </article>
+    </section>
+  </main>
+
+  <aside aria-labelledby="sidebar-heading">
+    <h2 id="sidebar-heading">Latest News</h2>
+    <p>Check out our latest blog posts and updates.</p>
+  </aside>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Your Company Name. All rights reserved.</p>
+  </footer>
+</body>
+</html>
