@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Metadata -->
+  <title>Learning HTML5 Semantics</title>
+  <meta name="description" content="A simple, semantically correct HTML5 web page demonstrating accessibility and SEO best practices.">
+  <meta name="keywords" content="HTML5, semantics, accessibility, SEO, web design, beginner web development">
+  <meta name="author" content="Your Name">
+
+</head>
+<body>
+  <!-- Header with site branding -->
+  <header>
+    <h1>Learning HTML5 Semantics</h1>
+    <p>A beginner-friendly guide to building accessible and SEO-ready web pages.</p>
+    
+    <!-- Navigation landmark -->
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main id="main-content">
+    <!-- About section -->
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>This page demonstrates how to structure content using HTML5 semantic elements, while keeping accessibility and SEO in mind.</p>
+    </section>
+
+    <!-- Articles section -->
+    <section id="articles" aria-labelledby="articles-heading">
+      <h2 id="articles-heading">Featured Articles</h2>
+      
+      <article>
+        <header>
+          <h3>Why Semantic HTML Matters</h3>
+        </header>
+        <p>Semantic HTML improves readability for both users and search engines. It helps assistive technologies like screen readers better interpret content structure.</p>
+      </article>
+
+      <article>
+        <header>
+          <h3>Accessibility First Approach</h3>
+        </header>
+        <p>Building accessible websites ensures inclusivity. By using correct landmarks, heading order, and attributes like <code>aria-label</code>, you enhance usability for all users.</p>
+      </article>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <address>
+        <p>For questions or feedback, reach out via <a href="mailto:example@email.com">email</a>.</p>
+      </address>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Learning HTML5 Semantics. All rights reserved.</p>
+  </footer>
+</body>
+</html>
