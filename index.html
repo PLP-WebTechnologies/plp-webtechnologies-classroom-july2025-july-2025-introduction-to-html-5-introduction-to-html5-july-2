@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal bio site for AC. Learn about my background, education, and tech skills." />
+  <meta name="author" content="AC" />
+  <title>Augustine C. Anyasodor | Personal Bio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    header, main, footer {
+      max-width: 800px;
+      margin: auto;
+      padding: 1rem;
+    }
+    header {
+      background-color: #004aad;
+      color: white;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 0.5rem;
+      color: white;
+      text-decoration: underline;
+    }
+    section {
+      margin-top: 2rem;
+    }
+    h2 {
+      color: #004aad;
+    }
+    ul {
+      padding-left: 1.5rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+      color: #666;
+    }
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .skill-card {
+      background-color: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .skill-card:hover,
+    .skill-card:focus-within {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .skill-card h3 {
+      margin-top: 0;
+      color: #004aad;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header role="banner">
+    <h1>Augustine C. Anyasodor</h1>
+    <p>Frontend Developer & Tech Enthusiast</p>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Tech Skills</a>
+    </nav>
+  </header>
+
+  <main role="main">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Augustine! I'm passionate about technology, learning new tools, and building meaningful web experiences. I love exploring JavaScript, designing with HTML & CSS, and dabbling in Python for fun projects.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>University:</strong> B.Sc. in Computer Science – University of Lagos</li>
+        <li><strong>High School:</strong> Federal Government College, Lagos</li>
+      </ul>
+    </section>
+
+    <!-- ...everything above remains unchanged -->
+
+    <section id="skills">
+      <h2>Tech Skills</h2>
+      <div class="skill-grid" role="list">
+        <div class="skill-card" role="listitem">
+          <h3>HTML5</h3>
+          <p>Semantic and accessible markup structure.</p>
+        </div>
+        <div class="skill-card" role="listitem">
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, ES6+, interactivity.</p>
+        </div>
+        <div class="skill-card" role="listitem">
+          <h3>Python</h3>
+          <p>Scripting, data handling, simple automation.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Austin AC. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
