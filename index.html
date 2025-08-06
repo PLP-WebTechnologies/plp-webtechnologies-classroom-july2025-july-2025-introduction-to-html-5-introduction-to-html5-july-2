@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="Learn the basics of HTML5 structure, web accessibility, and on-page SEO through a simple, semantic example." />
+  <meta name="keywords"
+        content="HTML5, accessibility, SEO, semantic tags, web development, screen reader" />
+  <meta name="author" content="James" />
+
+  <title>HTML5 Accessibility & SEO Basics</title>
+</head>
+
+<body>
+  <header role="banner">
+    <h1>HTML5 Accessibility & SEO Basics</h1>
+    <nav role="navigation" aria-label="Main menu">
+      <ul>
+        <li><a href="#intro">Introduction</a></li>
+        <li><a href="#structure">Semantic Structure</a></li>
+        <li><a href="#accessibility">Accessibility</a></li>
+        <li><a href="#seo">SEO Fundamentals</a></li>
+        <li><a href="#footer">Footer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main role="main">
+    <section id="intro" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Introduction</h2>
+      <p>
+        This page demonstrates how to build a simple, semantic HTML5 layout
+        that’s accessible to screen readers and optimized for search
+        engines. No CSS or JavaScript is included—just clear HTML markup.
+      </p>
+    </section>
+
+    <section id="structure" aria-labelledby="structure-heading">
+      <h2 id="structure-heading">Semantic Structure</h2>
+      <ul>
+        <li><code>&lt;header&gt;</code> for page banner and navigation</li>
+        <li><code>&lt;nav&gt;</code> for primary links</li>
+        <li><code>&lt;main&gt;</code> for core content</li>
+        <li><code>&lt;section&gt;</code> for distinct topics</li>
+        <li><code>&lt;footer&gt;</code> for copyright and legal info</li>
+      </ul>
+    </section>
+
+    <section id="accessibility" aria-labelledby="accessibility-heading">
+      <h2 id="accessibility-heading">Accessibility Enhancements</h2>
+      <p>
+        Roles and ARIA attributes help assistive technologies navigate:
+      </p>
+      <ul>
+        <li><code>role="banner"</code> on the header</li>
+        <li><code>role="navigation"</code> and <code>aria-label</code> on the nav</li>
+        <li><code>role="main"</code> on the main content</li>
+        <li><code>aria-labelledby</code> to tie sections to their headings</li>
+      </ul>
+    </section>
+
+    <section id="seo" aria-labelledby="seo-heading">
+      <h2 id="seo-heading">SEO Fundamentals</h2>
+      <p>
+        On-page SEO basics covered here:
+      </p>
+      <ul>
+        <li>Logical heading order: <code>h1</code> → <code>h2</code></li>
+        <li>Descriptive meta description and keywords</li>
+        <li>Readable, keyword-rich content</li>
+        <li>Semantic tags that clarify content hierarchy</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="footer" role="contentinfo">
+    <p>&copy; 2025 Razkim. All rights reserved.</p>
+  </footer>
+</body>
+</html>
