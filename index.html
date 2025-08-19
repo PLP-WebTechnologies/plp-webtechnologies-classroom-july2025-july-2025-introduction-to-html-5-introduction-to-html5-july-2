@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- SEO Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A sample page demonstrating HTML5 semantic structure, accessibility, and SEO basics">
+    <meta name="keywords" content="HTML5, accessibility, SEO, web development">
+    <meta name="author" content="Your Name">
+    <title>HTML5 Semantic Page | Accessibility & SEO Basics</title>
+    
+    <!-- Accessibility: Helps screen readers understand page language -->
+</head>
+<body>
+    <!-- Skip to content link for keyboard users -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
+    <!-- Semantic Header -->
+    <header role="banner">
+        <h1>HTML5 Semantic Page</h1>
+        <p>Demonstrating Accessibility & SEO Basics</p>
+        
+        <!-- Semantic Navigation -->
+        <nav aria-label="Main navigation">
+            <h2 class="visually-hidden">Main Navigation</h2>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Main Content Area -->
+    <main id="main-content" role="main">
+        <!-- About Section -->
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Our Company</h2>
+            <p>We are dedicated to creating accessible, SEO-friendly websites using modern HTML5 standards.</p>
+            
+            <article>
+                <h3>Our Mission</h3>
+                <p>To make the web more inclusive and discoverable through semantic markup and best practices.</p>
+            </article>
+            
+            <article>
+                <h3>Our Team</h3>
+                <p>Our team consists of web accessibility specialists and SEO experts.</p>
+            </article>
+        </section>
+        
+        <!-- Services Section -->
+        <section id="services" aria-labelledby="services-heading">
+            <h2 id="services-heading">Our Services</h2>
+            
+            <article>
+                <h3>Accessibility Audits</h3>
+                <p>We review your website for WCAG compliance and provide detailed reports.</p>
+            </article>
+            
+            <article>
+                <h3>SEO Optimization</h3>
+                <p>Improve your search engine rankings with our proven techniques.</p>
+            </article>
+            
+            <article>
+                <h3>Semantic HTML Training</h3>
+                <p>Learn how to structure your content for both humans and machines.</p>
+            </article>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <aside aria-labelledby="testimonials-heading">
+            <h2 id="testimonials-heading">What Our Clients Say</h2>
+            <blockquote>
+                <p>"This team transformed our website's accessibility while improving our search rankings!"</p>
+                <footer>- Satisfied Client</footer>
+            </blockquote>
+        </aside>
+    </main>
+    
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact Us</h2>
+        <address>
+            <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+            <p>Phone: <a href="tel:+1234567890">(123) 456-7890</a></p>
+        </address>
+    </section>
+    
+    <!-- Semantic Footer -->
+    <footer role="contentinfo">
+        <h2 class="visually-hidden">Footer Information</h2>
+        <p>&copy; 2023 HTML5 Semantic Page. All rights reserved.</p>
+        <p><a href="privacy.html">Privacy Policy</a> | <a href="sitemap.html">Sitemap</a></p>
+        
+        <!-- Hidden heading for screen readers to describe the footer navigation -->
+        <h3 class="visually-hidden">Footer Navigation</h3>
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
