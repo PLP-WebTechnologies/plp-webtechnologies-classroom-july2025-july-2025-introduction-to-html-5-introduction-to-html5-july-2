@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Snacks By Rafiqi</title>
+            <link rel="stylesheet" href="styles.css">
+        </head>
+        <body>
+            <h1><strong>Rafiqi feeds your Cravings!</strong></h1><br>
+            <section>
+                <video width="320" height="240" controls poster="CLIP.jpg" autoplay>
+                    <source src="Video.mp4" type="video/mp4">
+                </video>
+            </section>
+            <section>
+                <nav>
+                   <ul type="">
+                       <li><a href="#home">Home</a></li>
+                       <li><a href="#Menu">Rafiqi's Menu</a></li>
+                       <li><a href="#Recipe">Rafiqi's Daily Recipe</a></li>
+                       <li><a href="#Order">Make Tastey Order</a></li>
+                       <li><a href="#Contact">Contact Rafiqi</a></li>
+                    </ul>
+                </nav>
+                <img src="c:\Users\USER\Desktop\Tuesday2\Card.jpeg" alt="Display of Business card" width="400" height="300">
+                <figcaption><blockquote><strong><em>---Folded Fresh. Spiced Right!---</em></strong></blockquote></figcaption>
+            </section>
+            <section id="home">
+                <h2>Welcome to Rafiqi's Snacks</h2><br>
+                <p>Discover the best snacks in town, crafted with legendary expertise to feed your meetups, picknicks, or just a breakfast anywhere!</p>
+            </section>
+            <section id="Menu">
+                <h2>Rafiqi's Menu</h2>
+                <ul>
+                    <li>Chips and Salsa</li>
+                    <li>Guacamole</li>
+                    <li>Nachos</li>
+                    <li>Quesadillas</li>
+                    <li>Tacos</li>
+                </ul>
+            </section>
+            <section id="Recipe">
+                <h2>Rafiqi's Daily Recipe</h2>
+                <p>Today's special is a delicious Guacamole recipe that you can make at home!</p>
+                <ol>
+                    <li>2 ripe avocados</li>
+                    <li>1 lime, juiced</li>
+                    <li>1 small onion, diced</li>
+                    <li>1 tomato, diced</li>
+                    <li>Salt to taste</li>
+                </ol>
+            </section>
+            <section id="Order">
+                <h2>Make a Tastey Order</h2>
+                <form action="submit_order.php" method="post">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Rafiqi Joe"><br><br>
+                    <label for="snack">Select Snack:</label>
+                    <select id="snack" name="snack" required>
+                        <option value="chips">Chips and Salsa</option>
+                        <option value="guacamole">Guacamole</option>
+                        <option value="nachos">Nachos</option>
+                        <option value="quesadillas">Quesadillas</option>
+                        <option value="tacos">Tacos</option>
+                    </select><br><br>
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" name="quantity" min="1" required placeholder="14pkts"><br><br>
+                    <label for="address">Delivery Address:</label>
+                    <input type="text" id="address" name="address" required placeholder="5th Street, PLot No.23" autocomplete="street-address"><br><br>
+                    <label for="order-id">Order ID:</label>
+                    <input type="text" id="order-id" name="order-id" value="RAF12345" readonly><br><br>
+                    <input type="submit" value="Order Now">
+                </form>
+            </section>
+            <section id="Contact">
+                <h2>Contact Rafiqi</h2>
+                <p>For any questions or feedback, feel free to reach out!</p>
+                <form action="submit_contact.php" method="post">
+                    <label for="contact-name">Your Name:</label>
+                    <input type="text" id="contact-name" name="contact-name" placeholder="Rafiqi Joe"><br><br>
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" placeholder="rafiqijoe@gmail.com"><br><br>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" required></textarea><br><br>
+                    <input type="submit" value="Send Message">
+                </form>               
+
+        </body>
+    </html>
